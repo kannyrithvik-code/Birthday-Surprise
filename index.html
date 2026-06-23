@@ -1,0 +1,732 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<title>Advance Happy Birthday My Love ❤️</title>
+
+
+
+<style>
+
+
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Segoe UI',sans-serif;
+
+}
+
+
+
+body{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #fff5f7,
+
+        #ffe4ec,
+
+        #ffd6e7,
+
+        #ffcce0,
+
+        #ffeef5
+
+    );
+
+    background-attachment:fixed;
+
+    overflow-x:hidden;
+
+    color:#d63384;
+
+}
+
+
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:4rem;
+
+    color:#ff2e63;
+
+    text-shadow:0 0 15px rgba(255,105,180,.4);
+
+}
+
+
+
+.hero h3{
+
+    margin-top:10px;
+
+    color:#ff4f81;
+
+}
+
+
+
+.hero p{
+
+    margin-top:20px;
+
+    font-size:1.3rem;
+
+}
+
+
+
+.btn{
+
+    margin-top:25px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff4f81;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.4s;
+
+}
+
+
+
+.btn:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.section{
+
+    padding:80px 20px;
+
+    text-align:center;
+
+}
+
+
+
+.section h2{
+
+    font-size:2.5rem;
+
+    margin-bottom:30px;
+
+    color:#ff2e63;
+
+}
+
+
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+
+.gallery img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    border:6px dark pink ;
+
+    box-shadow:
+
+        0 0 15px rgba(255,255,255,.8),
+
+        0 0 25px rgba(255,105,180,.5);
+
+    transition:.5s;
+
+}
+
+
+
+.gallery img:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.message{
+
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:1.3rem;
+
+    line-height:1.5;
+
+}
+
+
+
+.reasons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+
+
+.reason-card{
+
+    width:250px;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.8);
+
+    box-shadow:0 5px 15px rgba(255,105,180,.2);
+
+}
+
+
+
+.countdown{
+
+    font-size:2rem;
+
+    font-weight:bold;
+
+    color:#ff2e63;
+
+}
+
+
+
+.hidden-message{
+
+    display:none;
+
+    margin-top:30px;
+
+    font-size:1.5rem;
+
+    line-height:1.5;
+
+}
+
+
+
+.teddy{
+
+    font-size:100px;
+
+    animation:bounce 2s infinite;
+
+    margin-bottom:20px;
+
+}
+
+
+
+@keyframes bounce{
+
+    0%,100%{transform:translateY(0);}
+
+    50%{transform:translateY(-15px);}
+
+}
+
+
+
+footer{
+
+    padding:30px;
+
+    text-align:center;
+
+    font-size:1.2rem;
+
+}
+
+
+
+.heart{
+
+    position:fixed;
+
+    top:-20px;
+
+    pointer-events:none;
+
+    animation:fall linear forwards;
+
+}
+
+
+
+@keyframes fall{
+
+    to{
+
+        transform:translateY(110vh);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<audio id="bgMusic" loop>
+
+    <source src="music/romantic.mp3" type="audio/mp3">
+
+</audio>
+
+
+
+<section class="hero">
+
+
+
+<h1>Advance Happy Birthday My Love❤️</h1>
+
+
+
+<h3>💖 Forever & Always 💖</h3>
+
+
+
+<p>A Special Surprise Made With Love By YOUR KANNA💕</p>
+
+
+
+<button class="btn"
+
+onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+
+Open My Surprise🎁
+
+</button>
+
+
+
+</section>
+
+
+
+<section class="section" id="gallery">
+
+
+
+<h2>Our Beautiful Memories 📸</h2>
+
+
+
+<div class="gallery">
+
+    <img src="images/photo1.jpg">
+
+    <img src="images/photo2.jpg">
+
+    <img src="images/photo3.jpg">
+
+    <img src="images/photo4.jpg">
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section">
+
+
+
+<h2>My Message To You💌</h2>
+
+
+
+<div class="message">
+
+
+
+Dear Arthi❤️,
+
+
+
+<br><br>
+
+
+
+🎂❤️ Advance Happy Birthday My Love ❤️🎂
+
+
+
+<br><br>
+
+
+
+Your special day is almost here, and I couldn't wait to tell you how much you mean to me.<br><br>
+
+
+
+Thank you for filling my life with love, happiness, laughter, and countless beautiful memories.
+
+
+
+Every moment spent with you is a gift that I cherish deeply.<br><br>
+
+
+
+As your birthday approaches, I wish you endless happiness, success, good health, and all the love and joy your heart can hold.<br><br>
+
+
+
+You deserve all the happiness in the world because you make the world a better place simply by being in it.<br<br>
+
+
+
+❤️ Advance Happy Birthday, My Love ❤️
+
+
+
+<br><br>
+
+
+
+Forever Yours,
+
+
+
+<br>
+
+
+
+<b>Kanny 💖</b>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section">
+
+
+
+<h2>Why I Love You ❤️</h2>
+
+
+
+<div class="reasons">
+
+
+
+<div class="reason-card">😊 Your Beautiful Smile</div>
+
+<div class="reason-card">❤️ Your Caring Heart</div>
+
+<div class="reason-card">🌹 Your Kindness</div>
+
+<div class="reason-card">🤗 Your Support</div>
+
+<div class="reason-card">✨ The Happiness You Bring</div>
+
+<div class="reason-card">💖 Everything About You</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section">
+
+
+
+<h2>Countdown To Your Birthday 🎂</h2>
+
+
+
+<div class="countdown" id="countdown"></div>
+
+
+
+</section>
+
+
+
+<section class="section">
+
+
+
+<h2>One More Surprise ❤️</h2>
+
+
+
+<div class="teddy">🧸</div>
+
+
+
+<button class="btn" onclick="showMessage()">
+
+Click Here My Love ❤️
+
+</button>
+
+
+
+<div class="hidden-message" id="finalMessage">
+
+
+
+👑 Arthi 👑<br><br>
+
+
+
+Since 25-05-2022, everything in my life slowly started to feel more meaningful and beautiful. Arthi ❤️, you have become such an important part of my life that I can’t even imagine my days without you. There are moments when I feel extremely happy just thinking about you, and there are moments when I get emotional because of how much you mean to me. Over these years, we have shared so many memories that I will always treasure in my heart. You are my peace, my happiness, and my strength in every situation. Even when things are not perfect, my feelings for you remain constant and true. You have become someone I deeply care for and respect from the bottom of my heart. I will always be grateful for everything we have shared since that special day. No matter where life takes us, you will always remain special to me. Advance Happy Birthday My Princess Arthi ❤️
+
+Advance Happy Birthday My Princess ❤️
+
+
+
+<br><br>
+
+
+
+Love Forever,
+
+<br>
+
+Rithvik 💖
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<footer>
+
+Made With ❤️ By Kanny For Arthi
+
+</footer>
+
+
+
+<script>
+
+
+
+window.onload=function(){
+
+
+
+const music=document.getElementById("bgMusic");
+
+
+
+music.play().catch(()=>{
+
+document.body.addEventListener("click",()=>{
+
+music.play();
+
+},{once:true});
+
+});
+
+
+
+};
+
+
+
+const birthday=new Date("July 3, 2026 00:00:00").getTime();
+
+
+
+setInterval(()=>{
+
+
+
+const now=new Date().getTime();
+
+const distance=birthday-now;
+
+
+
+const days=Math.floor(distance/(1000*60*60*24));
+
+const hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+const minutes=Math.floor((distance%(1000*60*60))/(1000*60));
+
+const seconds=Math.floor((distance%(1000*60))/1000);
+
+
+
+document.getElementById("countdown").innerHTML =
+
+`${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds`;
+
+
+
+},1000);
+
+
+
+function showMessage(){
+
+document.getElementById("finalMessage").style.display="block";
+
+}
+
+
+
+function createHeart(){
+
+
+
+const heart=document.createElement("div");
+
+
+
+heart.classList.add("heart");
+
+heart.innerHTML="💖";
+
+
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*25)+"px";
+
+heart.style.animationDuration=(4+Math.random()*4)+"s";
+
+
+
+document.body.appendChild(heart);
+
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},8000);
+
+}
+
+
+
+setInterval(createHeart,300);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
+
+
+
